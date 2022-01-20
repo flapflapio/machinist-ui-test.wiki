@@ -6,6 +6,8 @@ Our team had made gifs for each acceptance test so that it can easily be viewed.
 
 ## User Story #1 
 
+![My Pic](https://github.com/flapflapio/machinist-ui-test/wiki/Addnode.gif)
+
 This test verifies that the user can add a new node onto the canvas.
 
 ## User Story #2
