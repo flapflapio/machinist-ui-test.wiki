@@ -6,6 +6,16 @@ Our team had made gifs for each acceptance test so that it can easily be viewed.
 
 ## User Story #1 
 
-
-
 This test verifies that the user can add a new node onto the canvas.
+
+## User Story #2
+
+This test verifies that the user can denote a start state onto a new added node. 
+
+## User Story #3
+
+This test verifies that the user can denote an end state to a node. 
+
+## User Story #4 
+
+This test verifies that the user can remove nodes on the canvas. 
