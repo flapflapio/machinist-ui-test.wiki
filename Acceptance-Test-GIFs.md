@@ -8,4 +8,4 @@ Our team had made gifs for each acceptance test so that it can easily be viewed.
 
 
 
-This test verifies that the user can add a node onto the canvas.
+This test verifies that the user can add a new node onto the canvas.
