@@ -12,6 +12,8 @@ This test verifies that the user can add a new node onto the canvas.
 
 ## User Story #2
 
+![denoteStartState](https://github.com/flapflapio/machinist-ui-test/wiki/denoteStartState.gif)
+
 This test verifies that the user can denote a start state onto a new added node. 
 
 ## User Story #3
