@@ -2,7 +2,7 @@
 
 Our team had made gifs for each acceptance test so that it can easily be viewed. The acceptance test runs the machinist website by selenium. Each GIF has a description of which user story it tests on. 
 
-* User Story #1 - Add Node onto the Canvas  
+* [gfdg](https://github.com/flapflapio/machinist-ui-test/wiki/Acceptance-Test-GIFs#:~:text=Acceptance%20Test%20GIFs-,User%20Story%20%231,-User%20Story%20%232)
 
 ## User Story #1 
 
