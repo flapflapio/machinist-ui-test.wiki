@@ -27,7 +27,7 @@ This test verifies that the user can remove nodes on the canvas.
 
 ## User Story #5
 
-![Transitionlabel](https://github.com/flapflapio/machinist-ui-test/wiki/Transitionlabel.gif)
+![transitionlabel](https://github.com/flapflapio/machinist-ui-test/wiki/transitionlabel.gif)
 
 This test verifies that after adding transitions and a label, the label is present and visible. 
 
