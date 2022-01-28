@@ -5,7 +5,7 @@ Our team had made gifs for each acceptance test so that it can easily be viewed.
 * [User Story #1 - Add New Node onto Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-1)
 * [User Story #2 - Denote Node with Start State](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-2)
 * [User Story #3 - Denote Node with End State](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-3)
-* [User Story #4 - Remove Node on Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-4)
+* [User Story #4 - Delete Node on Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-4)
 * [User Story #5 - Labels under Transitions Are Present](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-5)
 * [User Story #6 - Run Inputs Dialog](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-6)
 
