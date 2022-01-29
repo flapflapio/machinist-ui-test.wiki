@@ -6,10 +6,11 @@ Our team had made gifs for each acceptance test so that it can easily be viewed.
 * [User Story #2 - Denote Node with Start State](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-2)
 * [User Story #3 - Denote Node with End State](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-3)
 * [User Story #4 - Delete Node on Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-4)
-* [User Story #5 - Labels under Transitions Are Present](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-5)
-* [User Story #6 - Labels on States Are Present](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-6)
-* [User Story #7 - Run Inputs Dialog](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-7)
-* [User Story #8 - Drag Node on Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-8)
+* [User Story #5 - Create Transition between Nodes](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-5)
+* [User Story #6 - Labels under Transitions Are Present](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-6)
+* [User Story #7 - Labels on States Are Present](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-7)
+* [User Story #8 - Run Inputs Dialog](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-8)
+* [User Story #9 - Drag Node on Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-9)
 
 ## User Story #1 
 
@@ -37,23 +38,29 @@ This test verifies that the user can remove nodes on the canvas.
 
 ## User Story #5
 
+![transition](https://github.com/flapflapio/machinist-ui-test/wiki/transition.gif)
+
+This test verifies that the user can create transitions between nodes. 
+
+## User Story #6
+
 ![transitionlabel](https://github.com/flapflapio/machinist-ui-test/wiki/transitionlabel.gif)
 
 This test verifies that after adding transitions and a label, the label is present and visible. 
 
-## User Story #6
+## User Story #7
 
 ![nodelabel](https://github.com/flapflapio/machinist-ui-test/wiki/nodelabel.gif)
 
 This test verifies that , after creating a new state, the label of the state is present. 
 
-## User Story #7
+## User Story #8
 
 ![runinputs](https://github.com/flapflapio/machinist-ui-test/wiki/runinputs.gif)
 
 This test verifies that the user can verify running inputs. 
 
-## User Story #8
+## User Story #9
 
 ![drag](https://github.com/flapflapio/machinist-ui-test/wiki/drag.gif)
 
