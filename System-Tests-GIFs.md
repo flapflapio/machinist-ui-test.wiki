@@ -8,6 +8,7 @@ Our team had made gifs for each acceptance test so that it can easily be viewed.
 * [User Story #4 - Delete Node on Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-4)
 * [User Story #5 - Labels under Transitions Are Present](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-5)
 * [User Story #6 - Run Inputs Dialog](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-6)
+* [User Story #7 - Drag Node on Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-7)
 
 ## User Story #1 
 
@@ -23,9 +24,13 @@ This test verifies that the user can denote a start state onto a new added node.
 
 ## User Story #3
 
-This test verifies that the user can denote an end state to a node. 
+![endstat](https://github.com/flapflapio/machinist-ui-test/wiki/endstat.gif)
+
+This test verifies that the user can denote an end state to a node.
 
 ## User Story #4 
+
+![deletenode](https://github.com/flapflapio/machinist-ui-test/wiki/deletenode.gif)
 
 This test verifies that the user can remove nodes on the canvas. 
 
@@ -40,3 +45,9 @@ This test verifies that after adding transitions and a label, the label is prese
 ![runinputs](https://github.com/flapflapio/machinist-ui-test/wiki/runinputs.gif)
 
 This test verifies that the user can verify running inputs. 
+
+## User Story #7
+
+![drag](https://github.com/flapflapio/machinist-ui-test/wiki/drag.gif)
+
+This test verifies that the user can drag a state node anywhere onto the canvas. 
