@@ -12,6 +12,10 @@ Our team had made gifs for each acceptance test so that it can easily be viewed.
 * [User Story #8 - Run Inputs Dialog](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-8)
 * [User Story #9 - Drag Node on Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-9)
 * [User Story #10 - Create an Account](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-10)
+* [User Story #11 - Login ](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-11)
+* [User Story #12 - Upload a File ](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-12)
+* [User Story #13 - Delete a File ](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-13)
+* [User Story #14 - Modify Own Account ](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-14)
 
 ## User Story #1 
 
@@ -71,4 +75,28 @@ This test verifies that the user can drag a state node anywhere onto the canvas.
 
 ![create](https://github.com/flapflapio/machinist-ui-test/wiki/create.gif)
 
-This test verifies that the user can create a new account on the machinist website.  
+This test verifies that the user can create a new account on the machinist website.
+
+## User Story #11
+
+![Sign](https://github.com/flapflapio/machinist-ui-test/wiki/Sign.gif)
+
+This test verifies that the user can login to the machinist website with an existing account. 
+
+## User Story #12
+
+![uploadfile](https://github.com/flapflapio/machinist-ui-test/wiki/uploadfile.gif)
+
+This test verifies that the user can upload files into the file storage.
+
+## User Story #13
+
+![delete](https://github.com/flapflapio/machinist-ui-test/wiki/delete.gif)
+
+This test verifies that the user can delete files from the file storage.
+
+## User Story #14
+
+![useraccount](https://github.com/flapflapio/machinist-ui-test/wiki/delete.gif)
+
+This test verifies that the user has the option of modifying their account or signing out. 
