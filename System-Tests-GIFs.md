@@ -1,4 +1,4 @@
-## System Test GIFs
+## System Test GIFs Release
 
 Our team had made gifs for each acceptance test so that it can easily be viewed. The acceptance test runs the machinist website by selenium. Each GIF has a description of which user story it tests on. 
 
@@ -11,6 +11,7 @@ Our team had made gifs for each acceptance test so that it can easily be viewed.
 * [User Story #7 - Labels on States Are Present](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-7)
 * [User Story #8 - Run Inputs Dialog](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-8)
 * [User Story #9 - Drag Node on Canvas](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-9)
+* [User Story #10 - Create an Account](https://github.com/flapflapio/machinist-ui-test/wiki/System-Tests-GIFs#user-story-10)
 
 ## User Story #1 
 
@@ -65,3 +66,9 @@ This test verifies that the user can verify running inputs.
 ![drag](https://github.com/flapflapio/machinist-ui-test/wiki/drag.gif)
 
 This test verifies that the user can drag a state node anywhere onto the canvas. 
+
+## User Story #10
+
+![create](https://github.com/flapflapio/machinist-ui-test/wiki/create.gif)
+
+This test verifies that the user can create a new account on the machinist website.  
